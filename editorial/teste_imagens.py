@@ -15,9 +15,10 @@ Image.open(io.BytesIO(raw)).verify()
 session=requests.Session()
 session.headers['User-Agent']='CuriosidadesDoMundo/1.0 (editorial image connectivity test)'
 report=[]
-urls=[a['href'] for a in soup.select('section.page p.credit a')]
+manifest=root/'editorial'/'pauta.json'
+urls=[m['fonte'] for m in json.loads(manifest.read_text(encoding='utf-8'))['materias']] if manifest.exists() else [a['href'] for a in soup.select('section.page p.credit a')]
 import xml.etree.ElementTree as ET
-for feed in ['https://www.nasa.gov/feed/','https://www.esa.int/rssfeed/Our_Activities/Space_Science','https://www.usgs.gov/rss/news']:
+for feed in ([] if manifest.exists() else ['https://www.nasa.gov/feed/','https://www.sciencedaily.com/rss/top/science.xml','https://www.noaa.gov/rss.xml']):
     try:
         resp=session.get(feed,timeout=20)
         resp.raise_for_status()
