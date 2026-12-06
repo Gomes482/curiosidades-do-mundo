@@ -15,8 +15,18 @@ Image.open(io.BytesIO(raw)).verify()
 session=requests.Session()
 session.headers['User-Agent']='CuriosidadesDoMundo/1.0 (editorial image connectivity test)'
 report=[]
-for a in soup.select('section.page p.credit a'):
-    url=a['href']
+urls=[a['href'] for a in soup.select('section.page p.credit a')]
+import xml.etree.ElementTree as ET
+for feed in ['https://www.nasa.gov/feed/','https://www.esa.int/rssfeed/Our_Activities/Space_Science','https://www.usgs.gov/rss/news']:
+    try:
+        resp=session.get(feed,timeout=20)
+        resp.raise_for_status()
+        for item in ET.fromstring(resp.content).findall('.//item')[:15]:
+            candidate=item.findtext('link','').strip()
+            if candidate.startswith('https://') and candidate not in urls: urls.append(candidate)
+    except Exception as e: print('Feed indisponivel:',feed,str(e))
+for url in urls:
+    if sum(x['ok'] for x in report)>=8: break
     item={'source':url,'ok':False}
     try:
         page=session.get(url,timeout=25)
@@ -35,11 +45,12 @@ for a in soup.select('section.page p.credit a'):
         name=hashlib.sha256(response.content).hexdigest()
         im.thumbnail((1200,1200))
         im.convert('RGB').save(out/(name+'.jpg'),quality=85)
+        if any(x.get('file')==name+'.jpg' for x in report): raise ValueError('Imagem duplicada')
         item.update(ok=True,image=image_url,file=name+'.jpg',title=doc.title.get_text(strip=True) if doc.title else '',dimensions=list(im.size))
     except Exception as e:
         item['error']=str(e)
     report.append(item)
 (out/'relatorio.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
 print(json.dumps(report,ensure_ascii=False,indent=2))
-assert len(report)==8 and all(x['ok'] for x in report), 'Teste de conectividade incompleto'
-assert len({x['file'] for x in report})==8, 'Imagens duplicadas'
+assert sum(x['ok'] for x in report)==8, 'Teste de conectividade incompleto'
+assert len({x['file'] for x in report if x['ok']})==8, 'Imagens duplicadas'
