@@ -1,0 +1,110 @@
+[
+  {
+    "source": "https://science.nasa.gov/image-article/apod-2026-november-11-ngc-4449-small-galaxy-big-impact/",
+    "ok": true,
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/galaxies/irregular/NGC%204449.jpg?w=1024&h=660&fit=clip",
+    "file": "335068be0735421f811013c788cecc00931af7a9dd3c8f428b440d872eee4421.jpg",
+    "title": "APOD: 2026 November 11 - NGC 4449: Small Galaxy, Big Impact - NASA Science",
+    "dimensions": [
+      1024,
+      660
+    ]
+  },
+  {
+    "source": "https://phys.org/news/2026-11-chemical-hint-poisoned-weapons-arabia.html",
+    "ok": false,
+    "error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-chemical-hint-poisoned-weapons-arabia.html"
+  },
+  {
+    "source": "https://phys.org/news/2026-11-bandicoot-species-trawling-museum-drawers.html",
+    "ok": false,
+    "error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-bandicoot-species-trawling-museum-drawers.html"
+  },
+  {
+    "source": "https://www.esa.int/et/articles/about-us/directorates/science/euclid/euclid-discovers-new-comet",
+    "ok": true,
+    "image": "https://media.esa.int/global/public/common/image/2026/10/402029/image-thumb__402029__social_share/comet-c-2026-s1-euclid-streaks-across-the-sky.d23e70ae.jpg",
+    "file": "1a1ee93d3294f13edbbd23424367316ab694f0f9e1911631ececbde275fb643f.jpg",
+    "title": "Euclid discovers new comet",
+    "dimensions": [
+      1200,
+      630
+    ]
+  },
+  {
+    "source": "https://phys.org/news/2026-11-physicists-closer-zeptoverse-year-particle.html",
+    "ok": false,
+    "error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-physicists-closer-zeptoverse-year-particle.html"
+  },
+  {
+    "source": "https://www.esa.int/articles/about-us/directorates/science/hubble-tracks-new-decagon-encircling-saturn-s-south-pole",
+    "ok": true,
+    "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2026/09/decagon_on_saturn_s_south_pole_colour_image/27443470-1-eng-GB/397763/image-thumb__397763__social_share/Decagon_on_Saturn_s_south_pole_colour_image.e58f567d.jpg",
+    "file": "fe8074fb739918be2aa05d44ba3f31fa6a0e5b622c57d969b4cc95addf8cee94.jpg",
+    "title": "Hubble tracks new decagon encircling Saturn’s south pole",
+    "dimensions": [
+      1200,
+      630
+    ]
+  },
+  {
+    "source": "https://science.nasa.gov/image-article/apod-2026-november-12-moon-venus-and-spica-meet/",
+    "ok": true,
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/conjunction-bubak.jpg?w=818&h=1024&fit=clip",
+    "file": "d542f901570243fa0544cfe302569e42d7f01d0c9ed236dda941d7787124e868.jpg",
+    "title": "APOD: 2026 November 12 - Moon, Venus and Spica Meet - NASA Science",
+    "dimensions": [
+      818,
+      1023
+    ]
+  },
+  {
+    "source": "https://phys.org/news/2026-11-science-scientists.html",
+    "ok": false,
+    "error": "403 Client Error: Forbidden for url: https://phys.org/news/2026-11-science-scientists.html"
+  },
+  {
+    "source": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+    "ok": true,
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SolarWindSounds_Parker_first_frame.jpg?w=360&h=384&fit=clip",
+    "file": "45114ecee61dfc3aecc9dc9e09d7182c0e086930b57ed1ee33b758c606e70629.jpg",
+    "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind - NASA Science",
+    "dimensions": [
+      360,
+      384
+    ]
+  },
+  {
+    "source": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+    "ok": true,
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1024&h=627&fit=clip",
+    "file": "48bf1021e12fc2f4c5ce725a2a37ed8433d47f6b67977fb6e45041eb98545e39.jpg",
+    "title": "APOD: 2026 December 5 - MESSENGER's First Day - NASA Science",
+    "dimensions": [
+      1024,
+      627
+    ]
+  },
+  {
+    "source": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+    "ok": true,
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg?w=1024&h=746&fit=clip",
+    "file": "6a73ddbc2ff3527fa395a9a680f3f9604df0bc47aedefccf4bf7de028e3bdb7c.jpg",
+    "title": "Sols 5091-5096: The Little Camera That Could - NASA Science",
+    "dimensions": [
+      1024,
+      746
+    ]
+  },
+  {
+    "source": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+    "ok": true,
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
+    "file": "da3bebe6e0f381758946a734dfca7ca9778b3a157d3eac2f67a8b05729c5f4f1.jpg",
+    "title": "Artemis III Crew Inspects Orion - NASA",
+    "dimensions": [
+      1200,
+      800
+    ]
+  }
+]
