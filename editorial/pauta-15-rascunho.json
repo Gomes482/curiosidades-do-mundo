@@ -1,0 +1,85 @@
+{
+  "edicao": 15,
+  "materias": [
+    {
+      "titulo": "O cadeado que guardou um segredo por 400 anos",
+      "tema": "ARQUEOLOGIA",
+      "fonte": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
+      "data": "05/12/2026",
+      "texto": "Pesquisadores utilizaram tomografia para desvendar a combinação de quatro letras de um cadeado recuperado de um naufrágio com mais de quatro séculos. A tecnologia permitiu investigar o mecanismo sem precisar desmontá-lo.",
+      "lia": "Imagine descobrir uma senha que ficou escondida durante quatro séculos!",
+      "credito": "Pendente de verificação",
+      "direitos": "pendente"
+    },
+    {
+      "titulo": "Pequenas esculturas de 40 mil anos",
+      "tema": "HISTÓRIA",
+      "fonte": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
+      "data": "05/12/2026",
+      "texto": "Duas esculturas de aves feitas de marfim de mamute foram descobertas em uma caverna alemã. Com cerca de dois centímetros, revelam a habilidade artística de seres humanos da pré-história.",
+      "lia": "Mesmo sem ferramentas modernas, nossos antepassados criavam verdadeiras obras de arte.",
+      "credito": "Pendente de verificação",
+      "direitos": "pendente"
+    },
+    {
+      "titulo": "Um peixe descoberto dentro de outro peixe",
+      "tema": "VIDA MARINHA",
+      "fonte": "https://timesofindia.indiatimes.com/science/wildlife/a-new-deep-sea-fish-species-an-8-cm-cardinalfish-has-been-named-from-a-single-specimen-found-inside-another-fishs-stomach-off-japan-in-1984-after-it-sat-unnoticed-in-a-tokyo-museum-for-42-years/articleshow/136377945.cms",
+      "data": "03/12/2026",
+      "texto": "Um exemplar de oito centímetros encontrado no estômago de outro peixe em 1984 permaneceu durante décadas em uma coleção japonesa antes de ser reconhecido como uma nova espécie.",
+      "lia": "Os museus também escondem descobertas que ainda estão esperando por alguém!",
+      "credito": "Pendente de verificação",
+      "direitos": "pendente"
+    },
+    {
+      "titulo": "Inteligência artificial investiga morcegos de museu",
+      "tema": "TECNOLOGIA",
+      "fonte": "https://www.zoo.cam.ac.uk/news/studying-museum-specimens-could-help-avert-future-pandemics",
+      "data": "04/12/2026",
+      "texto": "Pesquisadores identificaram 16 variantes de coronavírus em amostras de morcegos de Angola e da República Democrática do Congo. Modelos computacionais ajudaram a escolher quais amostras investigar.",
+      "lia": "A inteligência artificial ajudou os cientistas a encontrar pistas em uma enorme coleção.",
+      "credito": "Pendente de verificação",
+      "direitos": "pendente"
+    },
+    {
+      "titulo": "Um texto antigo muda nossa visão do Egito",
+      "tema": "CULTURA",
+      "fonte": "https://www.ucl.ac.uk/arts-humanities/news/recently-discovered-hebrew-text-cairo-genizah",
+      "data": "04/12/2026",
+      "texto": "Um texto hebraico identificado pelo pesquisador Sacha Stern oferece novas pistas sobre a atividade científica no Egito do século VIII, período frequentemente descrito como pouco produtivo na história da ciência.",
+      "lia": "Um documento antigo pode mudar aquilo que aprendemos sobre uma época inteira.",
+      "credito": "Pendente de verificação",
+      "direitos": "pendente"
+    },
+    {
+      "titulo": "Fazendas experimentais enfrentam mudanças do clima",
+      "tema": "MEIO AMBIENTE",
+      "fonte": "https://news.flinders.edu.au/blog/2026/12/04/vital-trials-build-resilience-in-sas-agriculture/",
+      "data": "04/12/2026",
+      "texto": "Experimentos agrícolas no sul da Austrália investigam variedades de plantas e práticas de manejo capazes de melhorar a resistência das lavouras à variabilidade climática.",
+      "lia": "A ciência também trabalha para proteger os alimentos que chegam à nossa mesa.",
+      "credito": "Pendente de verificação",
+      "direitos": "pendente"
+    },
+    {
+      "titulo": "Polvos e os segredos da memória",
+      "tema": "NEUROCIÊNCIA",
+      "fonte": "https://www.jpost.com/science/article-916978",
+      "data": "05/12/2026",
+      "texto": "Uma pesquisa israelense investiga um mecanismo cerebral associado à preservação das memórias dos polvos. O estudo amplia a investigação sobre como esses invertebrados armazenam informações.",
+      "lia": "Os polvos têm muito a nos ensinar sobre as diferentes formas de inteligência.",
+      "credito": "Pendente de verificação",
+      "direitos": "pendente"
+    },
+    {
+      "titulo": "O custo invisível dos centros de dados",
+      "tema": "INOVAÇÃO",
+      "fonte": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+      "data": "05/12/2026",
+      "texto": "Uma pesquisa do MIT analisa os impactos sobre a saúde associados aos centros de dados nos Estados Unidos. O trabalho chama atenção para consequências ambientais da infraestrutura digital.",
+      "lia": "Até os serviços que parecem existir apenas na nuvem dependem de instalações físicas e energia.",
+      "credito": "Pendente de verificação",
+      "direitos": "pendente"
+    }
+  ]
+}
