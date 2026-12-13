@@ -71,12 +71,15 @@
       "tema": "Clima",
       "titulo": "El Niño ganha força no Pacífico",
       "data": "10/12/2026",
-      "fonte": "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+      "fonte": "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.html",
       "texto": "A atualização da NOAA indica probabilidade superior a 81% de um El Niño forte a muito forte durante janeiro a março de 2027. O acompanhamento das temperaturas oceânicas ajuda a avaliar riscos climáticos e impactos nos recifes.",
       "lia": "O calor do oceano pode influenciar o clima muito longe de onde começou.",
-      "imagem_url": null,
-      "credito": null,
-      "fonte_direitos": null
+      "imagem_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005688/elnino_eic_ssta_globes_wLegend_1670x835_latest.jpg",
+      "credito": "NASA Scientific Visualization Studio / Kel Elkins; dados NASA JPL MUR SST",
+      "fonte_direitos": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "direitos": "autorizado",
+      "imagem_descricao": "Visualização documental de dados de satélite, não fotografia convencional. Comparação 12/12/2025 e 12/12/2026, conferida visualmente em 13/12/2026. URL atualizada diariamente: arquivar imagem antes da publicação.",
+      "fonte_imagem": "https://svs.gsfc.nasa.gov/5688/"
     },
     {
       "tema": "Paleontologia",
