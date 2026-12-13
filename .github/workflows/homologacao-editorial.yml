@@ -18,6 +18,17 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests beautifulsoup4 pillow
+      - name: Exigir pauta real antes da montagem
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          p=pathlib.Path('editorial/pauta.json')
+          if not p.exists(): raise SystemExit('ERRO EDITORIAL: pauta.json ausente; proibido reutilizar edicao anterior')
+          d=json.loads(p.read_text())
+          assert len(d['materias'])==8, 'Pauta incompleta'
+          assert len({m['tema'] for m in d['materias']})>=4, 'Diversidade insuficiente'
+          assert all(m.get('credito') and m.get('direitos') in ('dominio publico','licenca aberta','autorizado') and m.get('imagem_url') and m.get('fonte_direitos') for m in d['materias']), 'Imagens ou direitos pendentes'
+          PY
       - run: python editorial/teste_imagens.py
       - run: python editorial/montar_previa.py
       - name: Guardar previa somente na homologacao
