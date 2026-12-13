@@ -1,7 +1,7 @@
 {
   "edicao": 15,
   "data": "13/12/2026",
-  "status": "oito matérias com fontes primárias; imagens e direitos ainda pendentes em parte",
+  "status": "Oito matérias com fontes primárias e imagens selecionadas; pendentes arquivamento, testes de download, arte Lia e integração HTML.",
   "materias": [
     {
       "tema": "Natureza",
@@ -63,10 +63,13 @@
       "fonte": "https://agencia.fapesp.br/estudo-revela-tecnologia-indigena-de-ate-800-anos-de-conservacao-de-paes-sob-o-solo-amazonico/59803",
       "texto": "Uma equipe internacional analisou 44 exemplares de pães indígenas amazônicos, alguns com até 800 anos. Feitos com plantas como mandioca e batata-mairá, eram enterrados para conservação. O estudo publicado na Science revela uma tradição alimentar independente e anterior à colonização.",
       "lia": "A floresta também guarda histórias de engenharia alimentar. Conhecimentos indígenas merecem reconhecimento.",
-      "credito": "Gilton Mendes dos Santos",
-      "imagem_url": null,
-      "fonte_direitos": null,
-      "nota_direitos": "Política https://agencia.fapesp.br/politica-de-republicacao-da-agencia-fapesp/30159 exige atenção à autorização de fotos; não reutilizar isoladamente a foto de terceiro sem confirmação. Buscar fotografia contextual licenciada ou substituir matéria."
+      "credito": "Cesar Augusto Chirosa Horie / Wikimedia Commons",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/REBIO_Abufari_Cesar_Augusto_Chirosa_Horie_%2803%29.jpg",
+      "fonte_direitos": "https://commons.wikimedia.org/wiki/File:REBIO_Abufari_Cesar_Augusto_Chirosa_Horie_(03).jpg",
+      "nota_direitos": "Alternativa licenciada à fotografia da FAPESP.",
+      "direitos": "CC BY-SA 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imagem_descricao": "Preparo de farinha de mandioca na Reserva Biológica do Abufari, Tapauá (AM), 27/02/2018. Fotografia contextual, não dos pães arqueológicos. Original visualizado; manter sem recorte."
     },
     {
       "tema": "Clima",
