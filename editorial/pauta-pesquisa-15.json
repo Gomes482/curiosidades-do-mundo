@@ -38,10 +38,33 @@
       "tema": "Astronomia",
       "titulo": "Roman revela suas primeiras imagens",
       "data": "07/12/2026",
-      "fonte": "https://science.nasa.gov/mission/roman-space-telescope/",
+      "fonte": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
       "texto": "A NASA apresentou sete imagens iniciais do telescópio espacial Roman, demonstrando sua capacidade de observar grandes áreas do céu com alta resolução. A missão estudará a energia escura e planetas fora do Sistema Solar.",
       "lia": "Observar uma área maior do céu permite comparar muitos objetos de uma vez.",
-      "imagem_url": null
+      "imagem_url": null,
+      "credito": "NASA, STScI, Caltech/IPAC; processamento: Joseph DePasquale, Robert Hurt, Alyssa Pagan, Dario Fadda, Maxime Rizzo"
+    },
+    {
+      "tema": "Arqueologia",
+      "titulo": "A padaria subterrânea da Amazônia",
+      "data": "11/12/2026",
+      "fonte": "https://agencia.fapesp.br/estudo-revela-tecnologia-indigena-de-ate-800-anos-de-conservacao-de-paes-sob-o-solo-amazonico/59803",
+      "texto": "Uma equipe internacional analisou 44 exemplares de pães indígenas amazônicos, alguns com até 800 anos. Feitos com plantas como mandioca e batata-mairá, eram enterrados para conservação. O estudo publicado na Science revela uma tradição alimentar independente e anterior à colonização.",
+      "lia": "A floresta também guarda histórias de engenharia alimentar. Conhecimentos indígenas merecem reconhecimento.",
+      "credito": "Gilton Mendes dos Santos",
+      "imagem_url": null,
+      "fonte_direitos": null
+    },
+    {
+      "tema": "Clima",
+      "titulo": "El Niño ganha força no Pacífico",
+      "data": "10/12/2026",
+      "fonte": "https://coralreefwatch.noaa.gov/satellite/analyses_guidance/enso_current_conditions.php",
+      "texto": "A atualização da NOAA indica probabilidade superior a 81% de um El Niño forte a muito forte durante janeiro a março de 2027. O acompanhamento das temperaturas oceânicas ajuda a avaliar riscos climáticos e impactos nos recifes.",
+      "lia": "O calor do oceano pode influenciar o clima muito longe de onde começou.",
+      "imagem_url": null,
+      "credito": null,
+      "fonte_direitos": null
     }
   ]
 }
