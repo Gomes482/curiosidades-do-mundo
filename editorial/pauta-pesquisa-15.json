@@ -1,0 +1,47 @@
+{
+  "edicao": 15,
+  "data": "13/12/2026",
+  "status": "pesquisa em andamento; URLs de imagens e licenças ainda não integralmente verificadas",
+  "materias": [
+    {
+      "tema": "Natureza",
+      "titulo": "Wisdom volta ao atol aos 75 anos",
+      "data": "11/12/2026",
+      "fonte": "https://www.fws.gov/press-release/2026-12/wisdom-back-midway-atoll-national-wildlife-refuge",
+      "texto": "A albatroz Wisdom voltou a Midway para a temporada reprodutiva. Identificada pela anilha Z333 em 6 de dezembro, ela foi marcada em 1956 e tem pelo menos 75 anos. Pesquisadores observaram comportamentos de cortejo com um possível novo parceiro.",
+      "lia": "Uma ave acompanhada por sete décadas nos ajuda a entender quanto ainda temos a aprender sobre a longevidade animal.",
+      "credito": "Dan Rapp/USFWS",
+      "direitos": "dominio publico",
+      "fonte_direitos": "https://www.fws.gov/media/wisdom-laysan-albatross-and-her-z333-bird-band-december-2026",
+      "imagem_url": null
+    },
+    {
+      "tema": "Meio ambiente",
+      "titulo": "Satélites procuram incêndios escondidos na Amazônia",
+      "data": "09/12/2026",
+      "fonte": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "texto": "Pesquisadores examinaram sinais térmicos de satélites para identificar possíveis focos de incêndio no oeste do Pará que escapam aos sistemas automáticos. A vegetação e a fumaça podem enfraquecer os sinais. Os dados complementares estão sendo compartilhados com pesquisadores brasileiros.",
+      "lia": "Nem todo incêndio aparece claramente do espaço. Combinar observações ajuda a proteger a floresta.",
+      "credito": "NASA Earth Observatory / Lauren Dauphin, dados Landsat/USGS",
+      "imagem_url": null
+    },
+    {
+      "tema": "Geologia",
+      "titulo": "O som das bolhas no fundo de Yellowstone",
+      "data": "07/12/2026",
+      "fonte": "https://www.usgs.gov/observatories/yvo/news/listening-gassy-floor-yellowstone-lake",
+      "texto": "Um microfone subaquático registrou a formação de bolhas de gás carbônico em fontes hidrotermais do lago Yellowstone. O estudo investiga se esses sons podem ajudar a compreender explosões hidrotermais.",
+      "lia": "Até o som de uma bolha pode guardar pistas sobre o interior da Terra.",
+      "imagem_url": null
+    },
+    {
+      "tema": "Astronomia",
+      "titulo": "Roman revela suas primeiras imagens",
+      "data": "07/12/2026",
+      "fonte": "https://science.nasa.gov/mission/roman-space-telescope/",
+      "texto": "A NASA apresentou sete imagens iniciais do telescópio espacial Roman, demonstrando sua capacidade de observar grandes áreas do céu com alta resolução. A missão estudará a energia escura e planetas fora do Sistema Solar.",
+      "lia": "Observar uma área maior do céu permite comparar muitos objetos de uma vez.",
+      "imagem_url": null
+    }
+  ]
+}
