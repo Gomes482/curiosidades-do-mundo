@@ -24,7 +24,10 @@
       "texto": "Pesquisadores examinaram sinais térmicos de satélites para identificar possíveis focos de incêndio no oeste do Pará que escapam aos sistemas automáticos. A vegetação e a fumaça podem enfraquecer os sinais. Os dados complementares estão sendo compartilhados com pesquisadores brasileiros.",
       "lia": "Nem todo incêndio aparece claramente do espaço. Combinar observações ajuda a proteger a floresta.",
       "credito": "NASA Earth Observatory / Lauren Dauphin, dados Landsat/USGS",
-      "imagem_url": null
+      "imagem_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261023_lrg.jpg?fit=clip&h=1000&w=1200",
+      "fonte_direitos": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "direitos": "autorizado",
+      "imagem_descricao": "Imagem Landsat de 23/10/2026, fonte e crédito confirmados; versão 150px visualizada, URL maior ainda precisa teste de download."
     },
     {
       "tema": "Geologia",
@@ -33,7 +36,8 @@
       "fonte": "https://www.usgs.gov/observatories/yvo/news/listening-gassy-floor-yellowstone-lake",
       "texto": "Um microfone subaquático registrou a formação de bolhas de gás carbônico em fontes hidrotermais do lago Yellowstone. O estudo investiga se esses sons podem ajudar a compreender explosões hidrotermais. A pesquisa original foi publicada em 2022; a reportagem de dezembro de 2026 revisita seus resultados.",
       "lia": "Até o som de uma bolha pode guardar pistas sobre o interior da Terra.",
-      "imagem_url": null
+      "imagem_url": null,
+      "nota_direitos": "Foto C. Linder/WHOI na página USGS não tem licença explícita; não usar sem confirmação. Buscar alternativa federal."
     },
     {
       "tema": "Astronomia",
@@ -42,8 +46,11 @@
       "fonte": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
       "texto": "A NASA apresentou sete imagens iniciais do telescópio espacial Roman, demonstrando sua capacidade de observar grandes áreas do céu com alta resolução. A missão estudará a energia escura e planetas fora do Sistema Solar.",
       "lia": "Observar uma área maior do céu permite comparar muitos objetos de uma vez.",
-      "imagem_url": null,
-      "credito": "NASA, STScI, Caltech/IPAC; processamento: Joseph DePasquale, Robert Hurt, Alyssa Pagan, Dario Fadda, Maxime Rizzo"
+      "imagem_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8QASRQ19V6D7AZ4B0ME18WQ.jpg?fit=clip&h=1080&w=1536",
+      "credito": "NASA, STScI, Caltech/IPAC; processamento: Joseph DePasquale, Robert Hurt, Alyssa Pagan, Dario Fadda, Maxime Rizzo",
+      "fonte_direitos": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "direitos": "autorizado",
+      "imagem_descricao": "Nebulosa Carina, imagem observacional divulgada em 07/12/2026, visualizada e conferida na página oficial https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/; uso editorial conforme diretrizes NASA, sem endosso."
     },
     {
       "tema": "Arqueologia",
