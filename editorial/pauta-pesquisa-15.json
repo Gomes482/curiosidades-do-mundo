@@ -65,7 +65,8 @@
       "lia": "A floresta também guarda histórias de engenharia alimentar. Conhecimentos indígenas merecem reconhecimento.",
       "credito": "Gilton Mendes dos Santos",
       "imagem_url": null,
-      "fonte_direitos": null
+      "fonte_direitos": null,
+      "nota_direitos": "Política https://agencia.fapesp.br/politica-de-republicacao-da-agencia-fapesp/30159 exige atenção à autorização de fotos; não reutilizar isoladamente a foto de terceiro sem confirmação. Buscar fotografia contextual licenciada ou substituir matéria."
     },
     {
       "tema": "Clima",
@@ -88,9 +89,12 @@
       "fonte": "https://www.si.edu/newsdesk/releases/smithsonian-scientists-discover-earliest-fossil-evidence-airborne-hearing-among",
       "texto": "Pesquisadores do Smithsonian identificaram em um crânio de Araeoscelis um osso auditivo parcialmente móvel. O fóssil encontrado no Texas em 1989 foi examinado por microtomografia. O resultado publicado na Palaeontology antecipa em cerca de 25 milhões de anos a origem conhecida dessa adaptação auditiva dos répteis.",
       "lia": "Uma descoberta pode estar escondida durante décadas numa coleção de museu.",
-      "credito": "Kelsey Jenkins e Hans Sues / Smithsonian (imagem da notícia; licença pendente)",
-      "imagem_url": null,
-      "fonte_direitos": null
+      "credito": "Skye McDavid / Wikimedia Commons",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Araeoscelis_casei.jpg",
+      "fonte_direitos": "https://commons.wikimedia.org/wiki/File:Araeoscelis_casei.jpg",
+      "direitos": "CC BY 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+      "imagem_descricao": "Fotografia documental de molde de esqueleto de Araeoscelis casei no Yale Peabody Museum, 10/04/2024. Imagem de contexto, não o crânio específico estudado em 2026. Original visualizado e licença confirmada; apresentar sem recorte ou indicar alterações."
     },
     {
       "tema": "Cultura",
