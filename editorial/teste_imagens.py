@@ -16,7 +16,9 @@ session=requests.Session()
 session.headers['User-Agent']='CuriosidadesDoMundo/1.0 (editorial image connectivity test)'
 report=[]
 manifest=root/'editorial'/'pauta.json'
-urls=[m['fonte'] for m in json.loads(manifest.read_text(encoding='utf-8'))['materias']] if manifest.exists() else [a['href'] for a in soup.select('section.page p.credit a')]
+assert manifest.exists(), 'Pauta editorial ausente'
+materias={m['fonte']:m for m in json.loads(manifest.read_text(encoding='utf-8'))['materias']}
+urls=list(materias)
 import xml.etree.ElementTree as ET
 for feed in ([] if manifest.exists() else ['https://www.nasa.gov/feed/','https://www.sciencedaily.com/rss/top/science.xml','https://www.noaa.gov/rss.xml']):
     try:
@@ -33,9 +35,8 @@ for url in urls:
         page=session.get(url,timeout=25)
         page.raise_for_status()
         doc=BeautifulSoup(page.text,'html.parser')
-        meta=doc.select_one('meta[property="og:image"], meta[name="twitter:image"]')
-        if not meta or not meta.get('content'): raise ValueError('Sem imagem editorial')
-        image_url=requests.compat.urljoin(page.url,meta['content'])
+        image_url=materias[url]['imagem_url']
+        if not image_url.startswith('https://'): raise ValueError('URL de imagem invalida')
         response=session.get(image_url,timeout=25)
         response.raise_for_status()
         if len(response.content)>15000000: raise ValueError('Imagem muito grande')
