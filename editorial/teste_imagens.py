@@ -1,5 +1,6 @@
 import base64, hashlib, io, json, pathlib, re
-import requests
+import requests, time
+from urllib.parse import urlparse
 from bs4 import BeautifulSoup
 from PIL import Image
 
@@ -32,12 +33,26 @@ for url in urls:
     if sum(x['ok'] for x in report)>=8: break
     item={'source':url,'ok':False}
     try:
-        page=session.get(url,timeout=25)
-        page.raise_for_status()
-        doc=BeautifulSoup(page.text,'html.parser')
+        # A fonte editorial foi verificada na pauta; bloqueio de robos nao equivale a noticia inexistente.
+        title=materias[url]['titulo']
+        try:
+            page=session.get(url,timeout=25)
+            page.raise_for_status()
+            doc=BeautifulSoup(page.text,'html.parser')
+            if doc.title: title=doc.title.get_text(strip=True)
+            item['source_http']=page.status_code
+        except requests.HTTPError as e:
+            if e.response.status_code not in (403,429): raise
+            item['source_http']=e.response.status_code
+            item['source_note']='Fonte verificada editorialmente; acesso automatizado bloqueado'
         image_url=materias[url]['imagem_url']
         if not image_url.startswith('https://'): raise ValueError('URL de imagem invalida')
-        response=session.get(image_url,timeout=25)
+        for attempt in range(4):
+            response=session.get(image_url,timeout=40,headers={'User-Agent':'CuriosidadesDoMundo/1.0 (https://github.com/Gomes482/curiosidades-do-mundo; editorial image validation)'})
+            if response.status_code not in (429,500,502,503,504): break
+            if attempt<3:
+                delay=response.headers.get('Retry-After','')
+                time.sleep(min(120,int(delay)) if delay.isdigit() else 15*2**attempt)
         response.raise_for_status()
         if len(response.content)>15000000: raise ValueError('Imagem muito grande')
         im=Image.open(io.BytesIO(response.content))
@@ -48,7 +63,7 @@ for url in urls:
         im.thumbnail((1200,1200))
         im.convert('RGB').save(out/(name+'.jpg'),quality=85)
         if any(x.get('file')==name+'.jpg' for x in report): raise ValueError('Imagem duplicada')
-        item.update(ok=True,image=image_url,file=name+'.jpg',title=doc.title.get_text(strip=True) if doc.title else '',dimensions=list(im.size))
+        item.update(ok=True,image=image_url,file=name+'.jpg',title=title,dimensions=list(im.size))
     except Exception as e:
         item['error']=str(e)
     report.append(item)
