@@ -21,13 +21,13 @@
       "titulo": "Satélites procuram incêndios escondidos na Amazônia",
       "data": "09/12/2026",
       "fonte": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
-      "texto": "Pesquisadores examinaram sinais térmicos de satélites para identificar possíveis focos de incêndio no oeste do Pará que escapam aos sistemas automáticos. A vegetação e a fumaça podem enfraquecer os sinais. Os dados complementares estão sendo compartilhados com pesquisadores brasileiros.",
+      "texto": "Pesquisadores examinaram dados térmicos de satélites para localizar possíveis incêndios no oeste do Pará que escapam aos sistemas automáticos. Em áreas próximas a Santarém, a análise complementar indica que o número de focos térmicos pode ser duas vezes maior que o detectado automaticamente. Vegetação, fumaça e nuvens podem enfraquecer os sinais.",
       "lia": "Nem todo incêndio aparece claramente do espaço. Combinar observações ajuda a proteger a floresta.",
       "credito": "NASA Earth Observatory / Lauren Dauphin, dados Landsat/USGS",
       "imagem_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261023_lrg.jpg?fit=clip&h=1000&w=1200",
       "fonte_direitos": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
       "direitos": "autorizado",
-      "imagem_descricao": "Imagem Landsat de 23/10/2026, fonte e crédito confirmados; versão 150px visualizada, URL maior ainda precisa teste de download."
+      "imagem_descricao": "Registro Landsat 9 de 23/10/2026, em cores falsas, com marcações de focos térmicos detectados e candidatos. Fonte e crédito reconfirmados na publicação NASA de 09/12/2026; download integral ainda requer validação."
     },
     {
       "tema": "Geologia",
