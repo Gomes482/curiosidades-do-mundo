@@ -13,7 +13,7 @@ if manifest.exists():
     assert len({m['fonte'] for m in data['materias']})==8
     report={m['source']:m for m in json.loads((out/'relatorio.json').read_text()) if m['ok']}
     for page,m in zip(pages[1:9],data['materias']):
-        assert all(m.get(k) for k in ('titulo','texto','lia','tema','fonte','credito','data','direitos'))
+        assert all(m.get(k) for k in ('titulo','texto','lia','tema','fonte','credito','data','direitos','imagem_url','fonte_direitos'))
         assert m['direitos'] in ('dominio publico','licenca aberta','autorizado')
         image=report[m['fonte']]
         raw=(out/image['file']).read_bytes()
@@ -22,13 +22,19 @@ if manifest.exists():
         page.select_one('.edition').string=f"EDIÇÃO {data['edicao']} · {m['data']}"
         page.select_one('.visual img')['src']='data:image/jpeg;base64,'+base64.b64encode(raw).decode()
         page.select_one('.visual img')['alt']=m['titulo']
-        page.select_one('.photo-credit').string=m['credito']
+        credit=page.select_one('.photo-credit')
+        credit.clear()
+        credit.append(m['credito']+' · '+m.get('licenca',m['direitos'])+' · '+m.get('imagem_descricao','')+' ')
+        rights=template.new_tag('a',href=m['fonte_direitos'])
+        rights.string='Fonte e direitos da imagem'
+        credit.append(rights)
+        page.select_one('.visual img')['style']='object-fit:contain;max-width:100%;height:auto'
         page.select_one('p:not([class])').string=m['texto']
         a=page.select_one('p.credit a'); a['href']=m['fonte']; a.string='Conferir notícia original'
         box=page.select_one('.lia'); box.clear()
         img=template.new_tag('img',attrs={'class':'lia-face','src':lia,'alt':'Lia'})
         box.append(img); box.append('Lia comenta: '+m['lia'])
-    pages[0].select_one('.edition').string=f"EDIÇÃO {data['edicao']} · PRÉVIA PARA APROVAÇÃO"
+    pages[0].select_one('.edition').string=f"EDIÇÃO {data['edicao']} · {data['data']} · PRÉVIA PARA APROVAÇÃO"
     pages[0].select_one('.visual').string='O MUNDO EM DESCOBERTAS'
     pages[0].select_one('.credit').string='Prévia editorial — não publicada.'
     pages[-1].select_one('p').string='Até a próxima edição!'
