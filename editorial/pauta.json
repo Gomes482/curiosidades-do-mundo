@@ -79,12 +79,13 @@
       "fonte": "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.html",
       "texto": "A atualização da NOAA indica probabilidade superior a 81% de um El Niño forte a muito forte durante janeiro a março de 2027. O acompanhamento das temperaturas oceânicas ajuda a avaliar riscos climáticos e impactos nos recifes.",
       "lia": "O calor do oceano pode influenciar o clima muito longe de onde começou.",
-      "imagem_url": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005688/elnino_eic_ssta_globes_wLegend_1670x835_latest.jpg",
+      "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/El_Ni%C3%B1o_2026-_Sea_Surface_Temperature_Anomaly_%282025_vs_2026%29_%E2%80%93_Updated_Daily_%28SVS5688%29.jpg",
       "credito": "NASA Scientific Visualization Studio / Kel Elkins; dados NASA JPL MUR SST",
-      "fonte_direitos": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "direitos": "autorizado",
-      "imagem_descricao": "Visualização científica de anomalias da temperatura superficial do Pacífico em 2025 e 2026, com média móvel de sete dias. Vermelho indica águas mais quentes que a média; azul, mais frias. Fonte NASA SVS publicada em 27/10/2026, reconferida em 14/12/2026. A URL é dinâmica: a data exata do quadro deve ser conferida e a imagem arquivada antes da publicação.",
-      "fonte_imagem": "https://svs.gsfc.nasa.gov/5688/"
+      "fonte_direitos": "https://commons.wikimedia.org/wiki/File:El_Ni%C3%B1o_2026-_Sea_Surface_Temperature_Anomaly_(2025_vs_2026)_%E2%80%93_Updated_Daily_(SVS5688).jpg",
+      "direitos": "dominio publico",
+      "imagem_descricao": "Visualização científica de arquivo comparando 27/10/2025 e 27/10/2026, com média móvel de sete dias. Tons quentes indicam águas acima da média; tons azuis, abaixo. Quadro fixo arquivado no Wikimedia Commons em 28/10/2026, visualizado e conferido em 15/12/2026. Não representa a situação exata de dezembro.",
+      "fonte_imagem": "https://svs.gsfc.nasa.gov/5688/",
+      "nota_direitos": "Arquivo fixo substitui URL dinâmica; domínio público nos EUA declarado na ficha do arquivo."
     },
     {
       "tema": "Paleontologia",
