@@ -62,7 +62,7 @@
       "titulo": "A padaria subterrânea da Amazônia",
       "data": "11/12/2026",
       "fonte": "https://agencia.fapesp.br/estudo-revela-tecnologia-indigena-de-ate-800-anos-de-conservacao-de-paes-sob-o-solo-amazonico/59803",
-      "texto": "Uma equipe internacional analisou 44 exemplares de pães indígenas amazônicos, alguns com até 800 anos. Feitos com plantas como mandioca e batata-mairá, eram enterrados para conservação. O estudo publicado na Science revela uma tradição alimentar independente e anterior à colonização.",
+      "texto": "Uma equipe internacional analisou 44 exemplares de pães indígenas amazônicos, alguns com até 800 anos. Feitos com plantas como mandioca e batata-mairá, eram enterrados para conservação. Seis exemplares foram datados por carbono-14. O estudo, publicado na Science em 10 de dezembro, confirma a origem pré-colonial dessa tradição alimentar, já conhecida pelas comunidades locais.",
       "lia": "A floresta também guarda histórias de engenharia alimentar. Conhecimentos indígenas merecem reconhecimento.",
       "credito": "Cesar Augusto Chirosa Horie / Wikimedia Commons",
       "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/REBIO_Abufari_Cesar_Augusto_Chirosa_Horie_%2803%29.jpg",
@@ -71,7 +71,8 @@
       "direitos": "licenca aberta",
       "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "imagem_descricao": "Preparo de farinha de mandioca na Reserva Biológica do Abufari, Tapauá (AM), 27/02/2018. Fotografia contextual, não dos pães arqueológicos. Original visualizado; manter sem recorte.",
-      "licenca": "CC BY-SA 4.0"
+      "licenca": "CC BY-SA 4.0",
+      "fonte_complementar": "https://www.science.org/doi/10.1126/science.aee9865"
     },
     {
       "tema": "Clima",
