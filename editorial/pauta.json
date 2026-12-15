@@ -95,7 +95,7 @@
       "titulo": "Um ouvido de 270 milhões de anos",
       "data": "10/12/2026",
       "fonte": "https://www.si.edu/newsdesk/releases/smithsonian-scientists-discover-earliest-fossil-evidence-airborne-hearing-among",
-      "texto": "Pesquisadores do Smithsonian identificaram em um crânio de Araeoscelis um osso auditivo parcialmente móvel. O fóssil encontrado no Texas em 1989 foi examinado por microtomografia. O resultado publicado na Palaeontology antecipa em cerca de 25 milhões de anos a origem conhecida dessa adaptação auditiva dos répteis.",
+      "texto": "Pesquisadores do Smithsonian identificaram em um crânio de Araeoscelis um osso auditivo parcialmente móvel. O fóssil encontrado no Texas em 1989 foi examinado por microtomografia. O artigo científico, disponibilizado em 9 de dezembro na Palaeontology e divulgado pelo museu no dia 10, sugere que essa adaptação auditiva surgiu cerca de 25 milhões de anos antes do que se conhecia. A presença de um tímpano primitivo é uma hipótese, não uma certeza.",
       "lia": "Uma descoberta pode estar escondida durante décadas numa coleção de museu.",
       "credito": "Skye McDavid / Wikimedia Commons",
       "imagem_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Araeoscelis_casei.jpg",
@@ -103,7 +103,8 @@
       "direitos": "licenca aberta",
       "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
       "imagem_descricao": "Fotografia documental de molde de esqueleto de Araeoscelis casei no Yale Peabody Museum, 10/04/2024. Imagem de contexto, não o crânio específico estudado em 2026. Original visualizado e licença confirmada; apresentar sem recorte ou indicar alterações.",
-      "licenca": "CC BY 4.0"
+      "licenca": "CC BY 4.0",
+      "fonte_complementar": "https://doi.org/10.1111/pala.70100"
     },
     {
       "tema": "Cultura",
