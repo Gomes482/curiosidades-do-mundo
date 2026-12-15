@@ -63,8 +63,8 @@
     "source": "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.html",
     "ok": true,
     "source_http": 200,
-    "image": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005688/elnino_eic_ssta_globes_wLegend_1670x835_latest.jpg",
-    "file": "e5f1cec67cf2fe86bf3c5287a42198056ccd71d6aaf68322b40edb679c24970c.jpg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/El_Ni%C3%B1o_2026-_Sea_Surface_Temperature_Anomaly_%282025_vs_2026%29_%E2%80%93_Updated_Daily_%28SVS5688%29.jpg",
+    "file": "651010a99b8888f2438140d6442fc12a51beea9db64c5e1ad06bc4ef06e76038.jpg",
     "title": "Climate Prediction Center: ENSO Diagnostic Discussion",
     "dimensions": [
       1200,
