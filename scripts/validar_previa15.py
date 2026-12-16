@@ -24,12 +24,16 @@ class Check(HTMLParser):
             if src.startswith("data:image/jpeg;base64,"):
                 data = base64.b64decode(src.split(",", 1)[1], validate=True)
                 assert data.startswith(b"\xff\xd8") and data.endswith(b"\xff\xd9")
-                self.photos.append(data)
-            elif src.startswith("data:image/svg+xml,"):
+                if "lia-face" in a.get("class", "").split():
+                    self.lia.append(data)
+                else:
+                    assert a.get("alt"), "Fotografia sem descrição"
+                    self.photos.append(data)
+            elif src.startswith("data:image/svg+xml,") and "lia-face" in a.get("class", "").split():
                 self.lia.append(src)
 parser = Check()
 parser.feed(html)
 assert parser.pages == 10
-assert len(parser.photos) == 8 and len(set(parser.photos)) == 8
-assert len(parser.lia) == 8 and len(set(parser.lia)) == 1
+assert len(parser.photos) == 8 and len(set(parser.photos)) == 8, ("Fotografias", len(parser.photos), len(set(parser.photos)))
+assert len(parser.lia) == 8 and len(set(parser.lia)) == 1, ("Lia", len(parser.lia), len(set(parser.lia)))
 print("Estrutura, créditos e integridade básica dos oito JPEGs: OK. Validação visual e HTTPS ainda necessárias.")
