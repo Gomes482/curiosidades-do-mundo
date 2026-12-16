@@ -1,7 +1,7 @@
 {
   "edicao": 15,
   "data": "13/12/2026",
-  "status": "Pauta consolidada para teste de homologação; aprovação e validação de imagens pendentes.",
+  "status": "Oito imagens incorporadas inspecionadas visualmente em 16/12/2026; confirmação direta da URL da imagem amazônica e prévia HTTPS pendentes.",
   "materias": [
     {
       "tema": "Natureza",
@@ -24,11 +24,13 @@
       "fonte": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
       "texto": "Pesquisadores examinaram dados térmicos de satélites para localizar possíveis incêndios no oeste do Pará que escapam aos sistemas automáticos. Em áreas próximas a Santarém, a análise complementar indica que o número de focos térmicos pode ser duas vezes maior que o detectado automaticamente. Vegetação, fumaça e nuvens podem enfraquecer os sinais. A equipe compartilha as localizações dos possíveis incêndios com pesquisadores brasileiros do MapBiomas, para complementar o monitoramento.",
       "lia": "Nem todo incêndio aparece claramente do espaço. Combinar observações ajuda a proteger a floresta.",
-      "credito": "NASA Earth Observatory / Lauren Dauphin; Landsat/USGS; candidatos HLS de Shi Jun Wee; dados ativos FIRMS",
+      "credito": "NASA Earth Observatory / Lauren Dauphin; dados Landsat/USGS",
       "imagem_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261023_lrg.jpg?fit=clip&h=1000&w=1200",
       "fonte_direitos": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
       "direitos": "autorizado",
-      "imagem_descricao": "Registro Landsat 9 de 23/10/2026, com círculos vermelhos para focos ativos detectados por Landsat nos dados HLS e azuis para candidatos HLS. A legenda não inclui focos ativos Sentinel-2. Legenda e créditos reconferidos na publicação NASA de 09/12/2026 em 15/12/2026; download integral ainda pendente."
+      "imagem_descricao": "Imagem Landsat 9 em falsas cores de 23/10/2026, a sudeste de Santarém. Áreas queimadas em marrom escuro, floresta em verde e fumaça visível. A versão incorporada não apresenta marcadores de focos. Conferência visual em 16/12/2026.",
+      "fonte_imagem": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261023.jpg?fit=clip&h=1400&w=768",
+      "nota_direitos": "A versão incorporada foi comparada visualmente com a imagem oficial anotada; a URL do arquivo sem anotações ainda precisa de confirmação direta."
     },
     {
       "tema": "Geologia",
