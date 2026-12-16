@@ -1,7 +1,7 @@
 {
   "edicao": 15,
   "data": "13/12/2026",
-  "status": "Oito imagens incorporadas inspecionadas visualmente em 16/12/2026; confirmação direta da URL da imagem amazônica e prévia HTTPS pendentes.",
+  "status": "Oito imagens incorporadas inspecionadas visualmente em 16/12/2026; procedência da imagem amazônica documentada; correspondência binária e prévia HTTPS pendentes.",
   "materias": [
     {
       "tema": "Natureza",
@@ -26,11 +26,11 @@
       "lia": "Nem todo incêndio aparece claramente do espaço. Combinar observações ajuda a proteger a floresta.",
       "credito": "NASA Earth Observatory / Lauren Dauphin; dados Landsat/USGS",
       "imagem_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261023_lrg.jpg?fit=clip&h=1000&w=1200",
-      "fonte_direitos": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "direitos": "autorizado",
+      "fonte_direitos": "https://commons.wikimedia.org/wiki/File:Hunting_for_Hidden_Fires_in_the_Amazon_(1535060_-_fires_oli2_20261023_lrg).jpg",
+      "direitos": "dominio publico",
       "imagem_descricao": "Imagem Landsat 9 em falsas cores de 23/10/2026, a sudeste de Santarém. Áreas queimadas em marrom escuro, floresta em verde e fumaça visível. A versão incorporada não apresenta marcadores de focos. Conferência visual em 16/12/2026.",
-      "fonte_imagem": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261023.jpg?fit=clip&h=1400&w=768",
-      "nota_direitos": "A versão incorporada foi comparada visualmente com a imagem oficial anotada; a URL do arquivo sem anotações ainda precisa de confirmação direta."
+      "fonte_imagem": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261023_lrg.jpg",
+      "nota_direitos": "Ficha do arquivo no Commons confirma origem NASA, crédito Lauren Dauphin, data 23/10/2026 e domínio público nos EUA; histórico identifica a URL original sem parâmetros. Correspondência binária com o JPEG incorporado ainda não testada."
     },
     {
       "tema": "Geologia",
