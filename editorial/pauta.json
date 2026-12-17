@@ -106,7 +106,8 @@
       "nota_direitos": "Arquivo fixo substitui URL dinâmica; domínio público nos EUA declarado na ficha do arquivo.",
       "fonte_complementar": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/archives/?month=12&type=strengths&year=2026",
       "fonte_verificacao_independente": "https://www.reuters.com/business/environment/us-forecaster-says-strong-to-very-strong-el-nino-likely-through-jan-march-2026-12-10/",
-      "nota_verificacao": "Reconferido em 17/12/2026: boletim NOAA CPC de 10/12/2026 e Reuters da mesma data confirmam persistência provável até março de 2027. A probabilidade superior a 81% refere-se à intensidade forte a muito forte, não à ocorrência de impactos locais. A visualização é de outubro."
+      "nota_verificacao": "Reconferido em 17/12/2026: boletim NOAA CPC de 10/12/2026 e Reuters da mesma data confirmam persistência provável até março de 2027. A probabilidade superior a 81% refere-se à intensidade forte a muito forte, não à ocorrência de impactos locais. A visualização é de outubro. Em 17/12, a tabela NOAA de dezembro confirma 49% forte e 32% muito forte (valores arredondados) para janeiro–março; reportagem AP de 11/12 registra divergências sobre recorde histórico conforme a métrica adotada.",
+      "fonte_verificacao_complementar": "https://apnews.com/article/52b8d2a17739a5c04d881d9158fbd0c6"
     },
     {
       "tema": "Paleontologia",
