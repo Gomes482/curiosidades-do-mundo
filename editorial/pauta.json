@@ -116,7 +116,9 @@
       "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
       "imagem_descricao": "Fotografia documental de molde de esqueleto de Araeoscelis casei no Yale Peabody Museum, 10/04/2024. Imagem de contexto, não o crânio específico estudado em 2026. Original visualizado e licença confirmada; apresentar sem recorte ou indicar alterações.",
       "licenca": "CC BY 4.0",
-      "fonte_complementar": "https://doi.org/10.1111/pala.70100"
+      "fonte_complementar": "https://doi.org/10.1111/pala.70100",
+      "fonte_verificacao_complementar": "https://www.smithsonianmag.com/smithsonian-institution/a-small-smushed-reptile-skull-from-more-than-270-million-years-ago-could-hold-the-earliest-evidence-of-an-eardrum-among-land-animals-180990013/",
+      "nota_verificacao": "Reconferido em 17/12/2026: artigo Palaeontology publicado online em 09/12, comunicado Smithsonian e reportagem Smithsonian Magazine de 10/12. A mobilidade parcial do osso auditivo é evidência anatômica; tímpano e capacidade auditiva efetiva permanecem hipóteses. A reportagem inclui ressalvas de pesquisadores não envolvidos no estudo. A imagem é de um molde de esqueleto, não do crânio estudado."
     },
     {
       "tema": "Cultura",
