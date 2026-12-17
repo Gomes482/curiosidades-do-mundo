@@ -1,4 +1,4 @@
-import base64, json, re
+import base64, json, re, hashlib
 from pathlib import Path
 from html.parser import HTMLParser
 
@@ -36,4 +36,11 @@ parser.feed(html)
 assert parser.pages == 10
 assert len(parser.photos) == 8 and len(set(parser.photos)) == 8, ("Fotografias", len(parser.photos), len(set(parser.photos)))
 assert len(parser.lia) == 8 and len(set(parser.lia)) == 1, ("Lia", len(parser.lia), len(set(parser.lia)))
+report = json.loads((root / "previa/relatorio.json").read_text(encoding="utf-8"))
+assert len(report) == 8
+by_source = {m["source"]: m for m in report}
+for materia, photo in zip(pauta["materias"], parser.photos):
+    entry = by_source[materia["fonte"]]
+    assert entry["ok"] and entry["image"] == materia["imagem_url"], materia["titulo"]
+    print(materia["titulo"], "JPEG SHA256:", hashlib.sha256(photo).hexdigest())
 print("Estrutura, créditos e integridade básica dos oito JPEGs: OK. Validação visual e HTTPS ainda necessárias.")
