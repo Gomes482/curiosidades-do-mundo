@@ -98,7 +98,9 @@
       "imagem_descricao": "Visualização científica de arquivo comparando 27/10/2025 e 27/10/2026, com média móvel de sete dias. Tons quentes indicam águas acima da média; tons azuis, abaixo. Quadro fixo arquivado no Wikimedia Commons em 28/10/2026, visualizado e conferido em 15/12/2026. Não representa a situação exata de dezembro.",
       "fonte_imagem": "https://svs.gsfc.nasa.gov/5688/",
       "nota_direitos": "Arquivo fixo substitui URL dinâmica; domínio público nos EUA declarado na ficha do arquivo.",
-      "fonte_complementar": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/archives/?month=12&type=strengths&year=2026"
+      "fonte_complementar": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/archives/?month=12&type=strengths&year=2026",
+      "fonte_verificacao_independente": "https://www.reuters.com/business/environment/us-forecaster-says-strong-to-very-strong-el-nino-likely-through-jan-march-2026-12-10/",
+      "nota_verificacao": "Reconferido em 17/12/2026: boletim NOAA CPC de 10/12/2026 e Reuters da mesma data confirmam persistência provável até março de 2027. A probabilidade superior a 81% refere-se à intensidade forte a muito forte, não à ocorrência de impactos locais. A visualização é de outubro."
     },
     {
       "tema": "Paleontologia",
