@@ -35,7 +35,8 @@
       "fonte_imagem": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261023_lrg.jpg",
       "nota_direitos": "Ficha do arquivo no Commons confirma origem NASA, crédito Lauren Dauphin, data 23/10/2026 e domínio público nos EUA; histórico identifica a URL original sem parâmetros. Correspondência binária com o JPEG incorporado ainda não testada.",
       "fonte_verificacao_complementar": "https://eo.belspo.be/en/news/satellites-uncover-hidden-fires-beneath-amazon-rainforest-canopy",
-      "nota_verificacao": "Reconferido em 17/12/2026: NASA Earth Observatory e plataforma belga de observação da Terra, ambas de 09/12/2026, confirmam estimativa de até o dobro de focos térmicos em algumas áreas, sinais enfraquecidos por vegetação, fumaça e nuvens e compartilhamento com parceiros brasileiros. Focos candidatos não equivalem automaticamente a incêndios confirmados."
+      "nota_verificacao": "Reconferido em 17/12/2026: NASA Earth Observatory e plataforma belga de observação da Terra, ambas de 09/12/2026, confirmam estimativa de até o dobro de focos térmicos em algumas áreas, sinais enfraquecidos por vegetação, fumaça e nuvens e compartilhamento com parceiros brasileiros. Focos candidatos não equivalem automaticamente a incêndios confirmados. Cobertura Space.com de 17/12/2026 confirma a identificação de focos candidatos por análise complementar e a aquisição Landsat 9 no sudeste de Santarém; mantida a estimativa da fonte primária NASA, pois a cobertura secundária diverge na contagem diária municipal.",
+      "fonte_verificacao_independente": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026"
     },
     {
       "tema": "Geologia",
