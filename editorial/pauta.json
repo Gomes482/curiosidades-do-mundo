@@ -46,7 +46,9 @@
       "credito": "Global Foundation for Ocean Exploration ROV Yogi / USGS",
       "direitos": "dominio publico",
       "fonte_direitos": "https://www.usgs.gov/media/images/steam-driven-vents-floor-yellowstone-lake-deep-hole",
-      "imagem_descricao": "Registro documental de fontes hidrotermais no fundo do lago Yellowstone, Deep Hole, agosto de 2017. Imagem visualizada e licença confirmada; não representa diretamente a gravação acústica."
+      "imagem_descricao": "Registro documental de fontes hidrotermais no fundo do lago Yellowstone, Deep Hole, agosto de 2017. Imagem visualizada e licença confirmada; não representa diretamente a gravação acústica.",
+      "fonte_complementar": "https://www.nature.com/articles/s43247-022-00417-6",
+      "nota_verificacao": "Reconferido em 17/12/2026: USGS de 07/12/2026 e artigo original de 2022 confirmam 13 horas de gravação, 66 eventos em cerca de três horas e profundidade aproximada de 115 m. A ficha USGS da imagem confirma domínio público e aquisição pelo ROV Yogi em agosto de 2017. Não há indicação de grande explosão iminente."
     },
     {
       "tema": "Astronomia",
