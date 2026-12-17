@@ -42,7 +42,7 @@
       "titulo": "O som das bolhas no fundo de Yellowstone",
       "data": "07/12/2026",
       "fonte": "https://www.usgs.gov/observatories/yvo/news/listening-gassy-floor-yellowstone-lake",
-      "texto": "Um microfone subaquático registrou a formação de bolhas de gás carbônico em fontes hidrotermais do lago Yellowstone. O estudo investiga se esses sons podem ajudar a compreender explosões hidrotermais. A pesquisa original foi publicada em 2022; a reportagem de dezembro de 2026 revisita seus resultados. O experimento registrou 66 sinais acústicos de bolhas em uma única noite, a cerca de 115 metros de profundidade. O USGS ressalta que não há indícios de uma grande explosão iminente no lago.",
+      "texto": "Um microfone subaquático registrou a formação de bolhas de gás carbônico em fontes hidrotermais do lago Yellowstone. O estudo investiga se esses sons podem ajudar a compreender explosões hidrotermais. A pesquisa original foi publicada em 2022; a reportagem de dezembro de 2026 revisita seus resultados. O experimento registrou 66 sinais acústicos de bolhas em aproximadamente três horas, durante uma gravação de 13 horas, a cerca de 115 metros de profundidade. O USGS ressalta que não há indícios de uma grande explosão iminente no lago.",
       "lia": "Até o som de uma bolha pode guardar pistas sobre o interior da Terra.",
       "imagem_url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/img7130.png",
       "nota_direitos": "Substituída a fotografia sem licença explícita por imagem documental USGS em domínio público.",
@@ -51,7 +51,7 @@
       "fonte_direitos": "https://www.usgs.gov/media/images/steam-driven-vents-floor-yellowstone-lake-deep-hole",
       "imagem_descricao": "Registro documental de fontes hidrotermais no fundo do lago Yellowstone, Deep Hole, agosto de 2017. Imagem visualizada e licença confirmada; não representa diretamente a gravação acústica.",
       "fonte_complementar": "https://www.nature.com/articles/s43247-022-00417-6",
-      "nota_verificacao": "Reconferido em 17/12/2026: USGS de 07/12/2026 e artigo original de 2022 confirmam 13 horas de gravação, 66 eventos em cerca de três horas e profundidade aproximada de 115 m. A ficha USGS da imagem confirma domínio público e aquisição pelo ROV Yogi em agosto de 2017. Não há indicação de grande explosão iminente."
+      "nota_verificacao": "Reconferido em 17/12/2026: USGS de 07/12/2026 e artigo original de 2022 confirmam 13 horas de gravação, 66 eventos em cerca de três horas e profundidade aproximada de 115 m. A ficha USGS da imagem confirma domínio público e aquisição pelo ROV Yogi em agosto de 2017. Não há indicação de grande explosão iminente. Em nova leitura do USGS, ajustado o texto principal para distinguir a duração da gravação da duração dos eventos."
     },
     {
       "tema": "Astronomia",
