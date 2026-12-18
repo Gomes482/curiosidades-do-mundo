@@ -59,7 +59,7 @@
       "titulo": "Roman revela suas primeiras imagens",
       "data": "07/12/2026",
       "fonte": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-      "texto": "A NASA apresentou sete imagens iniciais do telescópio espacial Roman, demonstrando sua capacidade de observar grandes áreas do céu com alta resolução. A missão estudará a energia escura e planetas fora do Sistema Solar. A imagem da nebulosa Carina, a cerca de 7.500 anos-luz da Terra, reúne mais de dois milhões de estrelas em um mosaico de um bilhão de pixels, obtido em nove horas de observação.",
+      "texto": "A NASA apresentou sete imagens iniciais do telescópio espacial Roman, demonstrando sua capacidade de observar grandes áreas do céu com alta resolução. A missão estudará a energia escura e planetas fora do Sistema Solar. A imagem da nebulosa Carina, a cerca de 7.500 anos-luz da Terra, reúne mais de dois milhões de estrelas em um mosaico de um bilhão de pixels, obtido em nove horas de observação. Em 8 de dezembro, o observatório chegou à órbita operacional próxima ao ponto L2, segundo comunicado da NASA de 11 de dezembro.",
       "lia": "Observar uma área maior do céu permite comparar muitos objetos de uma vez.",
       "imagem_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8QASRQ19V6D7AZ4B0ME18WQ.jpg?fit=clip&h=1080&w=1536",
       "credito": "NASA, STScI, Caltech/IPAC; processamento: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard)",
@@ -68,9 +68,10 @@
       "imagem_descricao": "Nebulosa Carina, imagem observacional divulgada em 07/12/2026, visualizada e conferida na página oficial https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/; uso editorial conforme diretrizes NASA, sem endosso.",
       "fonte_complementar": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
       "fonte_credito": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
-      "nota_verificacao": "Crédito específico da nebulosa Carina e duração de nove horas reconferidos na galeria oficial e no comunicado NASA de 07/12/2026 em 16/12/2026. Em 17/12/2026, reconferida a reportagem Spaceflight Now de 07/12 e a galeria NASA: mais de dois milhões de estrelas, três campos de visão e nove horas de observação; imagens obtidas durante o comissionamento. Em 18/12/2026, Reuters de 07/12 e NASA confirmam sete imagens e fase de comissionamento; a missão científica plena estava prevista para janeiro de 2027.",
+      "nota_verificacao": "Crédito específico da nebulosa Carina e duração de nove horas reconferidos na galeria oficial e no comunicado NASA de 07/12/2026 em 16/12/2026. Em 17/12/2026, reconferida a reportagem Spaceflight Now de 07/12 e a galeria NASA: mais de dois milhões de estrelas, três campos de visão e nove horas de observação; imagens obtidas durante o comissionamento. Em 18/12/2026, Reuters de 07/12 e NASA confirmam sete imagens e fase de comissionamento; a missão científica plena estava prevista para janeiro de 2027. Comunicado NASA de 11/12 confirma chegada à órbita operacional de L2 em 08/12, após divulgação das imagens; operações científicas previstas para 01/01/2027.",
       "fonte_verificacao_independente": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
-      "fonte_verificacao_complementar": "https://www.reuters.com/science/nasa-release-first-images-nancy-grace-roman-space-telescope-2026-12-07/"
+      "fonte_verificacao_complementar": "https://www.reuters.com/science/nasa-release-first-images-nancy-grace-roman-space-telescope-2026-12-07/",
+      "fonte_verificacao_orbita": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
     },
     {
       "tema": "Arqueologia",
